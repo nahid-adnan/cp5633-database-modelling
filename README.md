@@ -3,7 +3,12 @@
 **CP5633 — Database Modelling | JCU (James Cook University)**\
 Student: B M Nahid Hasan Adnan
 
-A portfolio of MySQL Workbench practicals and the final database modelling assignment from CP5633. It runs from first ERDs and many-to-many bridges, through normalisation, to a 27-table schema whose business rules are enforced and tested in MySQL.
+A portfolio of my CP5633 assessments: **Assessment 1**, the final database modelling assignment, and **Assessment 2**, Practicals 1–6. It runs from first ERDs and many-to-many bridges, through normalisation, to a 27-table schema whose business rules are enforced and tested in MySQL.
+
+| Folder | Assessment |
+|--------|------------|
+| `assessment-1-twrn-wildlife-rescue/` | Assessment 1: DB Modelling Assignment (TWRN) |
+| `assessment-2-practicals/` | Assessment 2: Practicals 1–6, one folder each |
 
 ![TWRN final ERD](assessment-1-twrn-wildlife-rescue/twrn_erd.png)
 
@@ -56,7 +61,9 @@ INSERT INTO CENTRE_TRANSFER VALUES ('CE260045', '2026-08-25', 'C02', 'C02', 'x',
 -- ERROR 3819 (HY000): Check constraint 'ck_transfer_two_centres' is violated.
 ```
 
-## Practicals Overview
+## Assessment 2 — Practicals 1–6
+
+Six practicals in `assessment-2-practicals/`, one folder each. Assessment 2 also included an SQL Practical Test, which is not part of this repo.
 
 ### Practical 1 — First ERDs in MySQL Workbench
 
@@ -132,10 +139,10 @@ Taking a single student table from 1NF to 3NF.
 - Practicals 1–3 are models only. They were not forward-engineered, so they have no SQL.
 - All people, addresses and phone numbers in the test data are fictional.
 - The assignment brief, lecture slides and data supplied by the subject are not included. They belong to JCU.
-- Practicals 7–9 practised SQL queries on databases supplied by the subject, so they are not included either.
+- Practicals 7–9 practised SQL queries on databases supplied by the subject, in preparation for Assessment 2's SQL Practical Test. Neither is included.
 
 ## About
 
-These practicals and the assignment were completed as part of CP5633 — Database Modelling at James Cook University (Trimester 3, 2026).
+Both assessments were completed as part of CP5633 — Database Modelling at James Cook University (Trimester 3, 2026).
 
 Check out my other projects: [github.com/nahid-adnan](https://github.com/nahid-adnan)

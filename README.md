@@ -1,6 +1,6 @@
 # CP5633 Database Modelling
 
-CP5633 — Database Modelling | JCU (James Cook University)
+**CP5633 — Database Modelling | JCU (James Cook University)**\
 Student: B M Nahid Hasan Adnan
 
 A portfolio of MySQL Workbench practicals and the final database modelling assignment from CP5633. It runs from first ERDs and many-to-many bridges, through normalisation, to a 27-table schema whose business rules are enforced and tested in MySQL.

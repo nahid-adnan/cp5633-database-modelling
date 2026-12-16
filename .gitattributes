@@ -1,0 +1,5 @@
+# Count the SQL scripts in GitHub's language bar (SQL is classed as data by default).
+*.sql linguist-language=SQL linguist-detectable=true
+*.mwb binary
+*.pdf binary
+*.png binary
